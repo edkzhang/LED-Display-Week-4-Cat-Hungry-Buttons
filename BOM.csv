@@ -1,5 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-PCB Prototype,1,JLCPCB,$4.00,$4.00,https://cart.jlcpcb.com/shopcart/cart/?_t=1793580848877&spm=cart.2001&up_spm=Jlcpcb.Loginpage.1003
+PCB Prototype,1,JLCPCB,$2.00,$2.00,https://cart.jlcpcb.com/shopcart/cart/?_t=1793580848877&spm=cart.2001&up_spm=Jlcpcb.Loginpage.1003
 ESP32 DEVKIT v1 COMPATIBLE BOARD,1,Vetco,$10.95,$10.95,https://vetco.net/products/vupn2171_esp32_development_board_esp-wroom-32_d67?_pos=1&_sid=743efda9e&_ss=r
 220 Ohm Watt Resistor,3,Vetco,$0.29,$0.87,https://vetco.net/products/nte-qw122_220_ohm_1-4_watt_resistor?utm_source
 Push Button,3,Vetco,$0.69,$2.07,https://vetco.net/products/tactile-switch-button-standard-size?
